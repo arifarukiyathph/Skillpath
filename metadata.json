@@ -1,0 +1,6 @@
+{
+  "name": "SkillPath",
+  "description": "Career skill gap analyzer, personalized learning roadmap, project recommendations, and job description matcher for B.Tech graduates and IT freshers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

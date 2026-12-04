@@ -1,0 +1,226 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillPath — Sign Up</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c97b43a7d89b485c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#34D399',
+        'on-success': '#022C22',
+        'success-container': '#064E3B',
+        'on-success-container': '#A7F3D0',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FDE68A',
+        'dark-primary': '#4FDBC8',
+        'dark-on-primary': '#003731',
+        'dark-primary-container': '#14B8A6',
+        'dark-on-primary-container': '#00423B',
+        'dark-secondary': '#D0BCFF',
+        'dark-on-secondary': '#3C0091',
+        'dark-secondary-container': '#571BC1',
+        'dark-on-secondary-container': '#E9DDFF',
+        'dark-tertiary': '#FFB59E',
+        'dark-on-tertiary': '#5E1800',
+        'dark-tertiary-container': '#F38764',
+        'dark-on-tertiary-container': '#6C2106',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0D1322',
+        'dark-on-background': '#DDE2F8',
+        'dark-surface': '#0D1322',
+        'dark-surface-dim': '#0D1322',
+        'dark-surface-bright': '#33394A',
+        'dark-surface-container-lowest': '#080E1D',
+        'dark-surface-container-low': '#151B2B',
+        'dark-surface-container': '#191F2F',
+        'dark-surface-container-high': '#242A3A',
+        'dark-surface-container-highest': '#2F3445',
+        'dark-on-surface': '#DDE2F8',
+        'dark-surface-variant': '#3C4947',
+        'dark-on-surface-variant': '#BBCAC6',
+        'dark-outline': '#859490',
+        'dark-outline-variant': '#3C4947',
+        'dark-inverse-surface': '#DDE2F8',
+        'dark-inverse-on-surface': '#2A3040',
+        'dark-inverse-primary': '#006B5F',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased min-h-screen flex flex-col items-center justify-center px-4 py-gutter-xl">
+
+  <main class="w-full max-w-md flex flex-col items-center gap-gutter-lg">
+
+    <!-- Centered Auth Card -->
+    <section class="w-full rounded-xl bg-dark-surface-container border border-dark-outline-variant/40 p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+
+      <!-- Logo & Heading -->
+      <header class="flex flex-col items-center text-center gap-gutter-md">
+        <a href="../home/ChooseYourCareer.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-md">
+          <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0" aria-hidden="true">
+            <defs>
+              <linearGradient id="skillpath-logo-grad" x1="4" y1="28" x2="28" y2="5" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#4FDBC8"></stop>
+                <stop offset="100%" stop-color="#A78BFA"></stop>
+              </linearGradient>
+            </defs>
+            <path d="M8.5 24.5C20 28.5 25 22.5 17 17.5C9 12.5 15 10.5 25.5 6" stroke="url(#skillpath-logo-grad)" stroke-width="3.2" stroke-linecap="round"></path>
+            <path d="M20 5L26 5.8L23.8 11.2" stroke="url(#skillpath-logo-grad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span class="font-headline font-bold text-title-lg text-dark-on-surface" data-design-text-token="title-lg">SkillPath</span>
+        </a>
+
+        <h1 class="font-display text-headline-md text-dark-on-surface text-balance" data-design-text-token="headline-md">Create your account</h1>
+      </header>
+
+      <!-- Sign Up Form -->
+      <form action="../home/ChooseYourCareer.html" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="signup-name" class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Full Name</label>
+          <input id="signup-name" type="text" name="fullName" placeholder="Ananya Sharma" autocomplete="name" class="w-full rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface placeholder-dark-outline font-body text-body-md px-gutter-md py-3 focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="signup-email" class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Email</label>
+          <input id="signup-email" type="email" name="email" placeholder="ananya@example.com" autocomplete="email" class="w-full rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface placeholder-dark-outline font-body text-body-md px-gutter-md py-3 focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="signup-password" class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Password</label>
+          <div class="relative">
+            <input id="signup-password" type="password" name="password" placeholder="Create a strong password" autocomplete="new-password" class="w-full rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface placeholder-dark-outline font-body text-body-md pl-gutter-md pr-11 py-3 focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+            <button type="button" id="toggle-password" aria-label="Toggle password visibility" class="absolute inset-y-0 right-0 px-3 flex items-center text-dark-on-surface-variant hover:text-dark-on-surface focus-visible:outline-none">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- COMPONENT: button-primary -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="mt-1 w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg hover:opacity-90 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-opacity duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Sign Up</span>
+        </button>
+      </form>
+
+      <!-- Divider -->
+      <div class="flex items-center gap-gutter-md">
+        <div class="h-px flex-1 bg-dark-outline-variant/40"></div>
+        <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">or</span>
+        <div class="h-px flex-1 bg-dark-outline-variant/40"></div>
+      </div>
+
+      <!-- Continue with Google -->
+      <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-dark-surface-container-high border border-dark-outline-variant/60 text-dark-on-surface font-label text-label-lg hover:bg-dark-surface-container-highest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" class="shrink-0">
+          <path fill="#4285F4" d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.58-5.17 3.58-8.97z"></path>
+          <path fill="#34A853" d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96h-4.01v3.14C3.515 21.3 7.565 24 12.255 24z"></path>
+          <path fill="#FBBC05" d="M5.535 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62h-4.01a11.99 11.99 0 0 0 0 10.76l4.01-3.14z"></path>
+          <path fill="#EA4335" d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0 7.565 0 3.515 2.7 1.525 6.62l4.01 3.14c.95-2.85 3.6-4.96 6.72-4.96z"></path>
+        </svg>
+        <span data-design-text-token="label-lg">Continue with Google</span>
+      </button>
+
+      <!-- Bottom Switch Link -->
+      <p class="text-center font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+        Already have an account?
+        <a href="../log-in/LogIn.html" class="font-label text-label-lg text-dark-primary hover:underline ml-1">
+          <span data-design-text-token="label-lg">Log in</span>
+        </a>
+      </p>
+
+    </section>
+
+    <!-- Continue as Guest -->
+    <a href="../home/ChooseYourCareer.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change ease-state-change">
+      <span data-design-text-token="label-lg">Continue as guest</span>
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+    </a>
+
+  </main>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('toggle-password');
+      var input = document.getElementById('signup-password');
+      if (toggle && input) {
+        toggle.addEventListener('click', function () {
+          var isPassword = input.type === 'password';
+          input.type = isPassword ? 'text' : 'password';
+          var icon = toggle.querySelector('.material-symbols-outlined');
+          if (icon) icon.textContent = isPassword ? 'visibility_off' : 'visibility';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

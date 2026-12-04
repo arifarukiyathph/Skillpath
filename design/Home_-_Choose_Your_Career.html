@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillPath — Choose Your Career</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c97b43a7d89b485c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#34D399',
+        'on-success': '#022C22',
+        'success-container': '#064E3B',
+        'on-success-container': '#A7F3D0',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FDE68A',
+        'dark-primary': '#4FDBC8',
+        'dark-on-primary': '#003731',
+        'dark-primary-container': '#14B8A6',
+        'dark-on-primary-container': '#00423B',
+        'dark-secondary': '#D0BCFF',
+        'dark-on-secondary': '#3C0091',
+        'dark-secondary-container': '#571BC1',
+        'dark-on-secondary-container': '#E9DDFF',
+        'dark-tertiary': '#FFB59E',
+        'dark-on-tertiary': '#5E1800',
+        'dark-tertiary-container': '#F38764',
+        'dark-on-tertiary-container': '#6C2106',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0D1322',
+        'dark-on-background': '#DDE2F8',
+        'dark-surface': '#0D1322',
+        'dark-surface-dim': '#0D1322',
+        'dark-surface-bright': '#33394A',
+        'dark-surface-container-lowest': '#080E1D',
+        'dark-surface-container-low': '#151B2B',
+        'dark-surface-container': '#191F2F',
+        'dark-surface-container-high': '#242A3A',
+        'dark-surface-container-highest': '#2F3445',
+        'dark-on-surface': '#DDE2F8',
+        'dark-surface-variant': '#3C4947',
+        'dark-on-surface-variant': '#BBCAC6',
+        'dark-outline': '#859490',
+        'dark-outline-variant': '#3C4947',
+        'dark-inverse-surface': '#DDE2F8',
+        'dark-inverse-on-surface': '#2A3040',
+        'dark-inverse-primary': '#006B5F',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 bg-dark-surface-container-low border-b border-dark-outline-variant/40">
+    <div class="max-w-6xl mx-auto px-4 md:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+      <a href="../home/ChooseYourCareer.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-md">
+        <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0" aria-hidden="true">
+          <defs>
+            <linearGradient id="skillpath-logo-grad" x1="4" y1="28" x2="28" y2="5" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#4FDBC8"></stop>
+              <stop offset="100%" stop-color="#A78BFA"></stop>
+            </linearGradient>
+          </defs>
+          <path d="M8.5 24.5C20 28.5 25 22.5 17 17.5C9 12.5 15 10.5 25.5 6" stroke="url(#skillpath-logo-grad)" stroke-width="3.2" stroke-linecap="round"></path>
+          <path d="M20 5L26 5.8L23.8 11.2" stroke="url(#skillpath-logo-grad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <span class="font-headline font-bold text-title-lg text-dark-on-surface" data-design-text-token="title-lg">SkillPath</span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-gutter-lg">
+        <nav aria-label="Primary navigation" class="flex items-center gap-gutter-sm">
+          <a href="../home/ChooseYourCareer.html" aria-current="page" class="px-gutter-md py-2 rounded-md bg-dark-surface-container-high text-dark-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../learning-roadmap/LearningRoadmap.html" class="px-gutter-md py-2 rounded-md text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Roadmap</span>
+          </a>
+          <a href="../job-description-analyzer/JobDescriptionAnalyzer.html" class="px-gutter-md py-2 rounded-md text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Job Analyzer</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm pl-gutter-md border-l border-dark-outline-variant/40">
+          <a href="../log-in/LogIn.html" class="px-gutter-md py-2 rounded-md text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Log In</span>
+          </a>
+          <a href="../sign-up/SignUp.html" class="px-gutter-md py-2 rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Sign Up</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- COMPONENT: button-icon -->
+      <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-dark-surface-container-high text-dark-on-surface hover:bg-dark-surface-container-highest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden md:hidden border-t border-dark-outline-variant/40 bg-dark-surface-container-low px-4 py-3 flex-col gap-gutter-xs">
+      <a href="../home/ChooseYourCareer.html" aria-current="page" class="block px-gutter-md py-2.5 rounded-md bg-dark-surface-container-high text-dark-primary font-label text-label-lg">
+        <span data-design-text-token="label-lg">Home</span>
+      </a>
+      <a href="../learning-roadmap/LearningRoadmap.html" class="block px-gutter-md py-2.5 rounded-md text-dark-on-surface-variant hover:bg-dark-surface-container font-label text-label-lg">
+        <span data-design-text-token="label-lg">Roadmap</span>
+      </a>
+      <a href="../job-description-analyzer/JobDescriptionAnalyzer.html" class="block px-gutter-md py-2.5 rounded-md text-dark-on-surface-variant hover:bg-dark-surface-container font-label text-label-lg">
+        <span data-design-text-token="label-lg">Job Analyzer</span>
+      </a>
+      <div class="pt-gutter-xs mt-gutter-xs border-t border-dark-outline-variant/40 flex items-center gap-gutter-sm">
+        <a href="../log-in/LogIn.html" class="flex-1 text-center px-gutter-md py-2.5 rounded-md bg-dark-surface-container text-dark-on-surface font-label text-label-lg">
+          <span data-design-text-token="label-lg">Log In</span>
+        </a>
+        <a href="../sign-up/SignUp.html" class="flex-1 text-center px-gutter-md py-2.5 rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg">
+          <span data-design-text-token="label-lg">Sign Up</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 w-full max-w-6xl mx-auto px-4 md:px-gutter-lg py-gutter-xl md:py-section flex flex-col gap-gutter-xl">
+
+    <!-- Hero Section -->
+    <section class="max-w-3xl flex flex-col gap-gutter-md">
+      <!-- COMPONENT: typography-display -->
+      <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance">Know exactly what to learn for your dream IT job</h1>
+      <!-- COMPONENT: typography-body -->
+      <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">Built for B.Tech graduates and freshers. Pick a target role below to check your current skills, find your exact gaps, and get a week-by-week study plan.</p>
+    </section>
+
+    <!-- Choose Your Career Grid -->
+    <section aria-labelledby="career-roles-heading" class="flex flex-col gap-gutter-lg">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+        <h2 id="career-roles-heading" class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Choose your target role</h2>
+        <span class="font-label text-label-md text-dark-secondary" data-design-text-token="label-md">5 fresher-friendly tracks</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+        <!-- Role 1: Python Developer -->
+        <!-- COMPONENT: card-interactive -->
+        <a href="../skill-assessment/SkillAssessment.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-dark-surface-container border border-dark-outline-variant/40 p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:bg-dark-surface-container-high hover:border-dark-primary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <span class="w-11 h-11 rounded-md bg-dark-primary-container/20 text-dark-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">terminal</span>
+                </span>
+                <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Python Developer</h3>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-dark-outline group-hover:text-dark-primary transition-colors duration-state-change ease-state-change" aria-hidden="true">arrow_forward</span>
+            </header>
+
+            <ul class="flex flex-wrap gap-gutter-sm" aria-label="Key skills for Python Developer">
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">Python Basics</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">OOP</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">SQL</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">REST APIs</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">Flask</li>
+            </ul>
+          </div>
+
+          <div class="pt-gutter-sm border-t border-dark-outline-variant/30 flex items-center justify-between">
+            <span class="font-label text-label-md text-dark-primary" data-design-text-token="label-md">Start skill check</span>
+            <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">7 skills</span>
+          </div>
+        </a>
+
+        <!-- Role 2: Data Analyst -->
+        <!-- COMPONENT: card-interactive -->
+        <a href="../skill-assessment/SkillAssessment.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-dark-surface-container border border-dark-outline-variant/40 p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:bg-dark-surface-container-high hover:border-dark-secondary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-secondary transition-colors duration-state-change ease-state-change">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <span class="w-11 h-11 rounded-md bg-dark-secondary-container/40 text-dark-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">analytics</span>
+                </span>
+                <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Data Analyst</h3>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-dark-outline group-hover:text-dark-secondary transition-colors duration-state-change ease-state-change" aria-hidden="true">arrow_forward</span>
+            </header>
+
+            <ul class="flex flex-wrap gap-gutter-sm" aria-label="Key skills for Data Analyst">
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">SQL</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">Excel</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">Python &amp; Pandas</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">Power BI</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">Statistics</li>
+            </ul>
+          </div>
+
+          <div class="pt-gutter-sm border-t border-dark-outline-variant/30 flex items-center justify-between">
+            <span class="font-label text-label-md text-dark-secondary" data-design-text-token="label-md">Start skill check</span>
+            <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">6 skills</span>
+          </div>
+        </a>
+
+        <!-- Role 3: ML Engineer -->
+        <!-- COMPONENT: card-interactive -->
+        <a href="../skill-assessment/SkillAssessment.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-dark-surface-container border border-dark-outline-variant/40 p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:bg-dark-surface-container-high hover:border-dark-primary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <span class="w-11 h-11 rounded-md bg-dark-primary-container/20 text-dark-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">psychology</span>
+                </span>
+                <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">ML Engineer</h3>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-dark-outline group-hover:text-dark-primary transition-colors duration-state-change ease-state-change" aria-hidden="true">arrow_forward</span>
+            </header>
+
+            <ul class="flex flex-wrap gap-gutter-sm" aria-label="Key skills for ML Engineer">
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">Python</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">NumPy &amp; Pandas</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">Scikit-learn</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">Linear Algebra</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">FastAPI</li>
+            </ul>
+          </div>
+
+          <div class="pt-gutter-sm border-t border-dark-outline-variant/30 flex items-center justify-between">
+            <span class="font-label text-label-md text-dark-primary" data-design-text-token="label-md">Start skill check</span>
+            <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">8 skills</span>
+          </div>
+        </a>
+
+        <!-- Role 4: Frontend Developer -->
+        <!-- COMPONENT: card-interactive -->
+        <a href="../skill-assessment/SkillAssessment.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-dark-surface-container border border-dark-outline-variant/40 p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:bg-dark-surface-container-high hover:border-dark-secondary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-secondary transition-colors duration-state-change ease-state-change">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <span class="w-11 h-11 rounded-md bg-dark-secondary-container/40 text-dark-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">code</span>
+                </span>
+                <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Frontend Developer</h3>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-dark-outline group-hover:text-dark-secondary transition-colors duration-state-change ease-state-change" aria-hidden="true">arrow_forward</span>
+            </header>
+
+            <ul class="flex flex-wrap gap-gutter-sm" aria-label="Key skills for Frontend Developer">
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">HTML &amp; CSS</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">JavaScript</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">React</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">Tailwind CSS</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">Git &amp; GitHub</li>
+            </ul>
+          </div>
+
+          <div class="pt-gutter-sm border-t border-dark-outline-variant/30 flex items-center justify-between">
+            <span class="font-label text-label-md text-dark-secondary" data-design-text-token="label-md">Start skill check</span>
+            <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">7 skills</span>
+          </div>
+        </a>
+
+        <!-- Role 5: Java Developer -->
+        <!-- COMPONENT: card-interactive -->
+        <a href="../skill-assessment/SkillAssessment.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-dark-surface-container border border-dark-outline-variant/40 p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:bg-dark-surface-container-high hover:border-dark-primary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <span class="w-11 h-11 rounded-md bg-dark-primary-container/20 text-dark-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">deployed_code</span>
+                </span>
+                <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Java Developer</h3>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-dark-outline group-hover:text-dark-primary transition-colors duration-state-change ease-state-change" aria-hidden="true">arrow_forward</span>
+            </header>
+
+            <ul class="flex flex-wrap gap-gutter-sm" aria-label="Key skills for Java Developer">
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">Core Java &amp; OOP</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">Spring Boot</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">SQL</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">REST APIs</li>
+              <li class="px-3 py-1 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-md" data-design-text-token="label-md">Git &amp; Maven</li>
+            </ul>
+          </div>
+
+          <div class="pt-gutter-sm border-t border-dark-outline-variant/30 flex items-center justify-between">
+            <span class="font-label text-label-md text-dark-primary" data-design-text-token="label-md">Start skill check</span>
+            <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">7 skills</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var nav = document.getElementById('mobile-nav');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          var isHidden = nav.classList.contains('hidden');
+          nav.classList.toggle('hidden', !isHidden);
+          btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

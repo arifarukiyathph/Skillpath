@@ -1,0 +1,354 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillPath — Learning Roadmap</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c97b43a7d89b485c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#34D399',
+        'on-success': '#022C22',
+        'success-container': '#064E3B',
+        'on-success-container': '#A7F3D0',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FDE68A',
+        'dark-primary': '#4FDBC8',
+        'dark-on-primary': '#003731',
+        'dark-primary-container': '#14B8A6',
+        'dark-on-primary-container': '#00423B',
+        'dark-secondary': '#D0BCFF',
+        'dark-on-secondary': '#3C0091',
+        'dark-secondary-container': '#571BC1',
+        'dark-on-secondary-container': '#E9DDFF',
+        'dark-tertiary': '#FFB59E',
+        'dark-on-tertiary': '#5E1800',
+        'dark-tertiary-container': '#F38764',
+        'dark-on-tertiary-container': '#6C2106',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0D1322',
+        'dark-on-background': '#DDE2F8',
+        'dark-surface': '#0D1322',
+        'dark-surface-dim': '#0D1322',
+        'dark-surface-bright': '#33394A',
+        'dark-surface-container-lowest': '#080E1D',
+        'dark-surface-container-low': '#151B2B',
+        'dark-surface-container': '#191F2F',
+        'dark-surface-container-high': '#242A3A',
+        'dark-surface-container-highest': '#2F3445',
+        'dark-on-surface': '#DDE2F8',
+        'dark-surface-variant': '#3C4947',
+        'dark-on-surface-variant': '#BBCAC6',
+        'dark-outline': '#859490',
+        'dark-outline-variant': '#3C4947',
+        'dark-inverse-surface': '#DDE2F8',
+        'dark-inverse-on-surface': '#2A3040',
+        'dark-inverse-primary': '#006B5F',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 bg-dark-surface-container-low border-b border-dark-outline-variant/40">
+    <div class="max-w-6xl mx-auto px-4 md:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+      <a href="../home/ChooseYourCareer.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-md">
+        <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0" aria-hidden="true">
+          <defs>
+            <linearGradient id="skillpath-logo-grad" x1="4" y1="28" x2="28" y2="5" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#4FDBC8"></stop>
+              <stop offset="100%" stop-color="#A78BFA"></stop>
+            </linearGradient>
+          </defs>
+          <path d="M8.5 24.5C20 28.5 25 22.5 17 17.5C9 12.5 15 10.5 25.5 6" stroke="url(#skillpath-logo-grad)" stroke-width="3.2" stroke-linecap="round"></path>
+          <path d="M20 5L26 5.8L23.8 11.2" stroke="url(#skillpath-logo-grad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <span class="font-headline font-bold text-title-lg text-dark-on-surface" data-design-text-token="title-lg">SkillPath</span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-gutter-lg">
+        <nav aria-label="Primary navigation" class="flex items-center gap-gutter-sm">
+          <a href="../home/ChooseYourCareer.html" class="px-gutter-md py-2 rounded-md text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../learning-roadmap/LearningRoadmap.html" aria-current="page" class="px-gutter-md py-2 rounded-md bg-dark-surface-container-high text-dark-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Roadmap</span>
+          </a>
+          <a href="../job-description-analyzer/JobDescriptionAnalyzer.html" class="px-gutter-md py-2 rounded-md text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Job Analyzer</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm pl-gutter-md border-l border-dark-outline-variant/40">
+          <a href="../log-in/LogIn.html" class="px-gutter-md py-2 rounded-md text-dark-on-surface hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Log In</span>
+          </a>
+          <a href="../sign-up/SignUp.html" class="px-gutter-md py-2 rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Sign Up</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- COMPONENT: button-icon -->
+      <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-dark-surface-container-high text-dark-on-surface hover:bg-dark-surface-container-highest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden md:hidden border-t border-dark-outline-variant/40 bg-dark-surface-container-low px-4 py-3 flex-col gap-gutter-xs">
+      <a href="../home/ChooseYourCareer.html" class="block px-gutter-md py-2.5 rounded-md text-dark-on-surface-variant hover:bg-dark-surface-container font-label text-label-lg">
+        <span data-design-text-token="label-lg">Home</span>
+      </a>
+      <a href="../learning-roadmap/LearningRoadmap.html" aria-current="page" class="block px-gutter-md py-2.5 rounded-md bg-dark-surface-container-high text-dark-primary font-label text-label-lg">
+        <span data-design-text-token="label-lg">Roadmap</span>
+      </a>
+      <a href="../job-description-analyzer/JobDescriptionAnalyzer.html" class="block px-gutter-md py-2.5 rounded-md text-dark-on-surface-variant hover:bg-dark-surface-container font-label text-label-lg">
+        <span data-design-text-token="label-lg">Job Analyzer</span>
+      </a>
+      <div class="pt-gutter-xs mt-gutter-xs border-t border-dark-outline-variant/40 flex items-center gap-gutter-sm">
+        <a href="../log-in/LogIn.html" class="flex-1 text-center px-gutter-md py-2.5 rounded-md bg-dark-surface-container text-dark-on-surface font-label text-label-lg">
+          <span data-design-text-token="label-lg">Log In</span>
+        </a>
+        <a href="../sign-up/SignUp.html" class="flex-1 text-center px-gutter-md py-2.5 rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg">
+          <span data-design-text-token="label-lg">Sign Up</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 w-full max-w-4xl mx-auto px-4 md:px-gutter-lg py-gutter-xl md:py-section flex flex-col gap-gutter-xl">
+
+    <section class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 class="font-display text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">Python Developer Learning Roadmap</h1>
+        <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">A 4-week study plan with curated free resources to close your skill gaps.</p>
+      </div>
+      <a href="../project-recommendations/ProjectRecommendations.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-md bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-lg hover:opacity-90 shrink-0 transition-opacity duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_code</span>
+        <span data-design-text-token="label-lg">View Projects</span>
+      </a>
+    </section>
+
+    <!-- Week-by-Week Timeline -->
+    <ol class="relative flex flex-col gap-gutter-lg" aria-label="Weekly learning timeline">
+
+      <!-- Week 1 -->
+      <li class="flex gap-gutter-md md:gap-gutter-lg">
+        <div class="flex flex-col items-center shrink-0">
+          <span class="w-10 h-10 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg flex items-center justify-center tabular-nums" data-design-text-token="label-lg">W1</span>
+          <div class="w-0.5 flex-1 bg-dark-outline-variant/50 mt-2"></div>
+        </div>
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex-1 rounded-lg bg-dark-surface-container border border-dark-outline-variant/40 p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Week 1: Python OOP</h2>
+              <span class="px-3 py-1 rounded-full bg-dark-primary-container/20 text-dark-primary font-label text-label-md" data-design-text-token="label-md">Up Next</span>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Learn classes, objects, constructors, inheritance, and magic methods to write clean, reusable Python code.</p>
+          </header>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Free Resources</span>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+              <a href="https://www.youtube.com/watch?v=ZDa-Z5JzLYM" target="_blank" rel="noopener noreferrer" class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant/40 px-gutter-md py-3 flex flex-col gap-gutter-xs hover:bg-dark-surface-container-high hover:border-dark-primary/50 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-sm text-dark-error" data-design-text-token="label-sm">YouTube</span>
+                <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Corey Schafer OOP Series</span>
+              </a>
+              <a href="https://docs.python.org/3/tutorial/classes.html" target="_blank" rel="noopener noreferrer" class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant/40 px-gutter-md py-3 flex flex-col gap-gutter-xs hover:bg-dark-surface-container-high hover:border-dark-primary/50 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-sm text-dark-primary" data-design-text-token="label-sm">Official Docs</span>
+                <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Python.org Classes Guide</span>
+              </a>
+              <a href="https://www.freecodecamp.org/learn" target="_blank" rel="noopener noreferrer" class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant/40 px-gutter-md py-3 flex flex-col gap-gutter-xs hover:bg-dark-surface-container-high hover:border-dark-primary/50 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-sm text-dark-secondary" data-design-text-token="label-sm">Free Course</span>
+                <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">freeCodeCamp Python OOP</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </li>
+
+      <!-- Week 2 -->
+      <li class="flex gap-gutter-md md:gap-gutter-lg">
+        <div class="flex flex-col items-center shrink-0">
+          <span class="w-10 h-10 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-lg flex items-center justify-center tabular-nums" data-design-text-token="label-lg">W2</span>
+          <div class="w-0.5 flex-1 bg-dark-outline-variant/50 mt-2"></div>
+        </div>
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex-1 rounded-lg bg-dark-surface-container border border-dark-outline-variant/40 p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Week 2: SQL Fundamentals</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Strengthen joins, subqueries, aggregations, and connecting Python apps to SQLite and PostgreSQL.</p>
+          </header>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Free Resources</span>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+              <a href="https://www.youtube.com/watch?v=HXV3zeQKqGY" target="_blank" rel="noopener noreferrer" class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant/40 px-gutter-md py-3 flex flex-col gap-gutter-xs hover:bg-dark-surface-container-high hover:border-dark-primary/50 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-sm text-dark-error" data-design-text-token="label-sm">YouTube</span>
+                <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">SQL Full Database Course</span>
+              </a>
+              <a href="https://www.postgresql.org/docs/current/tutorial.html" target="_blank" rel="noopener noreferrer" class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant/40 px-gutter-md py-3 flex flex-col gap-gutter-xs hover:bg-dark-surface-container-high hover:border-dark-primary/50 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-sm text-dark-primary" data-design-text-token="label-sm">Official Docs</span>
+                <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">PostgreSQL Tutorial Docs</span>
+              </a>
+              <a href="https://sqlbolt.com/" target="_blank" rel="noopener noreferrer" class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant/40 px-gutter-md py-3 flex flex-col gap-gutter-xs hover:bg-dark-surface-container-high hover:border-dark-primary/50 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-sm text-dark-secondary" data-design-text-token="label-sm">Free Course</span>
+                <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">SQLBolt Interactive Lessons</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </li>
+
+      <!-- Week 3 -->
+      <li class="flex gap-gutter-md md:gap-gutter-lg">
+        <div class="flex flex-col items-center shrink-0">
+          <span class="w-10 h-10 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-lg flex items-center justify-center tabular-nums" data-design-text-token="label-lg">W3</span>
+          <div class="w-0.5 flex-1 bg-dark-outline-variant/50 mt-2"></div>
+        </div>
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex-1 rounded-lg bg-dark-surface-container border border-dark-outline-variant/40 p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Week 3: REST APIs &amp; HTTP</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Understand GET/POST/PUT/DELETE, JSON serialization, status codes, and testing endpoints with Postman.</p>
+          </header>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Free Resources</span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <a href="https://www.youtube.com/watch?v=-MTSQjw5DrM" target="_blank" rel="noopener noreferrer" class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant/40 px-gutter-md py-3 flex flex-col gap-gutter-xs hover:bg-dark-surface-container-high hover:border-dark-primary/50 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-sm text-dark-error" data-design-text-token="label-sm">YouTube</span>
+                <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">RESTful APIs in 100 Seconds &amp; Beyond</span>
+              </a>
+              <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview" target="_blank" rel="noopener noreferrer" class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant/40 px-gutter-md py-3 flex flex-col gap-gutter-xs hover:bg-dark-surface-container-high hover:border-dark-primary/50 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-sm text-dark-primary" data-design-text-token="label-sm">Official Docs</span>
+                <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">MDN Web Docs: HTTP Overview</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </li>
+
+      <!-- Week 4 -->
+      <li class="flex gap-gutter-md md:gap-gutter-lg">
+        <div class="flex flex-col items-center shrink-0">
+          <span class="w-10 h-10 rounded-full bg-dark-surface-container-highest text-dark-on-surface font-label text-label-lg flex items-center justify-center tabular-nums" data-design-text-token="label-lg">W4</span>
+        </div>
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex-1 rounded-lg bg-dark-surface-container border border-dark-outline-variant/40 p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Week 4: Flask Web Framework</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Build and deploy a complete CRUD backend with Flask routes, Jinja templates, and SQLAlchemy.</p>
+          </header>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Free Resources</span>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+              <a href="https://www.youtube.com/watch?v=dam0GPOAvVI" target="_blank" rel="noopener noreferrer" class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant/40 px-gutter-md py-3 flex flex-col gap-gutter-xs hover:bg-dark-surface-container-high hover:border-dark-primary/50 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-sm text-dark-error" data-design-text-token="label-sm">YouTube</span>
+                <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Python Flask Full Tutorial</span>
+              </a>
+              <a href="https://flask.palletsprojects.com/en/latest/quickstart/" target="_blank" rel="noopener noreferrer" class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant/40 px-gutter-md py-3 flex flex-col gap-gutter-xs hover:bg-dark-surface-container-high hover:border-dark-primary/50 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-sm text-dark-primary" data-design-text-token="label-sm">Official Docs</span>
+                <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Flask Quickstart Docs</span>
+              </a>
+              <a href="https://cs50.harvard.edu/web/" target="_blank" rel="noopener noreferrer" class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant/40 px-gutter-md py-3 flex flex-col gap-gutter-xs hover:bg-dark-surface-container-high hover:border-dark-primary/50 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-sm text-dark-secondary" data-design-text-token="label-sm">Free Course</span>
+                <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">CS50 Web Flask Module</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </li>
+
+    </ol>
+
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var nav = document.getElementById('mobile-nav');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          var isHidden = nav.classList.contains('hidden');
+          nav.classList.toggle('hidden', !isHidden);
+          btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
